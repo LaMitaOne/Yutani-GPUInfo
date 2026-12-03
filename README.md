@@ -1,9 +1,9 @@
-# Yutani-GPUInfo v1.0
+# Yutani-GPUInfo v1.1
 A lightweight, single-file Delphi unit for universal hardware-based GPU capability, VRAM, and compute shader speed detection — with **zero external dependencies**.
     
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/LaMitaOne/Yutani-GPUInfo)    
           
-<img height="400" alt="Unbenannt" src="https://github.com/user-attachments/assets/e5b452e6-fd39-42ca-ae82-d0b1212f6771" />
+<img height="400" alt="Unbenannt" src="https://github.com/user-attachments/assets/b5c39a5a-5960-40ca-82e5-c977b130a81f" />
     
 Instead of relying on fragile GPU name blacklists or whitelists, it queries actual hardware limits, memory availability, and real-world compute shader throughput across NVIDIA, AMD, Intel (HD / Iris / Arc), and exotic or virtualized GPUs.    
      
@@ -13,7 +13,9 @@ Instead of relying on fragile GPU name blacklists or whitelists, it queries actu
 - **OpenGL 4.3+ feature & limit queries:** Checks Compute Shaders, SSBOs, `imageLoad`/`imageStore`, Bindless Textures, max workgroup counts, and max SSBO sizes.
 - **15ms live compute micro-benchmark:** Runs a quick 262K-element SSBO compute pass to measure real GPU memory bandwidth and ALU throughput (`ComputeScore`).
 - **Automatic hardware tiering:** Classifies the GPU into `gtFallback`, `gtLowIGPU`, `gtMidIGPU`, or `gtDedicatedGPU` and provides ready-to-use workload budgets.
-     
+- **Dynamic Vulkan API Detection (`vulkan-1.dll`):** Probes Vulkan availability, driver/API version (`Major.Minor.Patch`), and active physical device name dynamically at runtime with zero external Vulkan SDKs or static DLL dependencies.   
+    
+   
 ## Quick Usage
 *(Requires an active OpenGL context)*
      
