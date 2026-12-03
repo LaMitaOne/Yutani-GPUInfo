@@ -1,5 +1,5 @@
 # Yutani-GPUInfo v1.1
-A lightweight, single-file Delphi unit for universal hardware-based GPU capability, VRAM, and compute shader speed detection — with **zero external dependencies**.
+A lightweight, single-file, framework-independent Delphi unit for universal Windows hardware-based GPU capability, VRAM, OpenGL 4.3 Compute/SSBO, and Vulkan API detection — with **zero external dependencies** (works standalone in VCL, FireMonkey, Console, or Service apps; the included VCL demo is just a minimal 1-button `TMemo` wrapper around `DetectGPUCapabilities` and `FormatGPUReport`).      
     
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/LaMitaOne/Yutani-GPUInfo)    
           
